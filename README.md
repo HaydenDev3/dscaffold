@@ -352,41 +352,11 @@ create-discord-bot create test-bot
 - **Templates**: Mustache-based templates for different file types
 - **Utils**: Shared utilities for file operations and formatting
 
-### Plugin System
-
-The CLI is designed to be extensible. You can create custom generators by extending the base generator classes:
-
-```typescript
-import { Generator } from 'create-discord-bot';
-
-export class CustomGenerator extends Generator {
-  async generate(targetPath: string): Promise<void> {
-    // Your custom generation logic
-  }
-}
-```
-
-## Contributing
-
-We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
-
-### Development Guidelines
-
-- Use TypeScript with strict mode
-- Follow the existing code style
-- Add tests for new features
-- Update documentation for API changes
-- Use conventional commits
-
-## License
-
-MIT © [Your Name](https://github.com/your-username)
-
-## Support
+<!-- ## Support
 
 - 📖 [Documentation](https://github.com/your-org/create-discord-bot/wiki)
 - 🐛 [Issue Tracker](https://github.com/your-org/create-discord-bot/issues)
-- 💬 [Discord Server](https://discord.gg/your-server)
+- 💬 [Discord Server](https://discord.gg/your-server) -->
 
 ## Related Projects
 
